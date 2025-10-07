@@ -1,0 +1,79 @@
+/* Grundlegende Reset-Regeln */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Gesamtstruktur */
+body {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+/* Header */
+.header {
+    display: flex;
+    
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: center;
+    
+}
+
+.navbar a {
+    
+}
+
+.navbar a:hover {
+}
+
+/* Hauptbereich mit Grid */
+.main-content {
+    display: grid;
+   
+   
+}
+
+/* Video-Bereich */
+.video-section {
+    
+}
+
+/* Neuer Bereich: Podcasts */
+.podcast-section {
+    
+	
+}
+
+.podcast-section ul {
+    list-style-type: none;
+}
+
+.podcast-section li {
+    margin-bottom: 10px;
+}
+
+.podcast-section a {
+    
+}
+
+.podcast-section a:hover {
+    text-decoration: underline;
+}
+
+/* Artikel-Bereich */
+.article-section {
+    background-color: #ffffff;
+    
+}
+
+/* Footer */
+.footer {
+    display: flex;
+
+}
+    
